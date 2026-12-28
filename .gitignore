@@ -1,0 +1,15 @@
+.venv/
+.tox/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+_build/
+build/
+dist/
+uv.lock
+.idea/
+.vscode/
+.DS_Store
